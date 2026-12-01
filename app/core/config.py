@@ -6,6 +6,6 @@ class Settings(BaseSettings):
 
     app_name: str = "Expense Tracker API"
     debug: bool = False
-
+    database_url: str
 
 settings = Settings()
